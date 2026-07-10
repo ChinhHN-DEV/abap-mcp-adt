@@ -1,6 +1,6 @@
 # MCP ABAP ADT ( For sc4sap application )
 
-**🌐 Language / 언어 / 言語**: **English** · [한국어](README.ko.md) · [日本語](README.ja.md)
+**🌐 Language / 言語**: **English** · [日本語](README.ja.md)
 
 [![npm version](https://img.shields.io/npm/v/@mcp-abap-adt/core)](https://www.npmjs.com/package/@mcp-abap-adt/core)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)

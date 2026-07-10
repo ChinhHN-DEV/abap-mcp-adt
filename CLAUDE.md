@@ -24,7 +24,7 @@ After any task that creates, updates, or deletes ABAP objects on SAP is fully ve
   - `Program` — target ABAP object(s) or TS handler paths
   - `Description`, `Issues`, `Resolution`, `Version`, `Date`
 - Page **body** must include **Before / After code blocks** for every substantive change (use fenced code blocks). This is non-negotiable — entries without before/after are incomplete.
-- Include an "활성화 정보" or "Activation info" table when changes were activated on SAP (object / method / transport / result).
+- Include an "Activation info" table when changes were activated on SAP (object / method / transport / result).
 
 Use `mcp__claude_ai_Notion__notion-create-pages` to create the entry and target the database via `collection://93762f92-598b-434e-bfc1-fa685a892ef2`.
 
